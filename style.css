@@ -42,6 +42,8 @@ main{
 }
 #botoes img:hover{
     transform: scale(1.2);
+    border: 2px solid white;
+    box-shadow: none;
 }
 #botoes{
     text-align: right;
